@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Administrator Login | Compassion Bible College</title>
+<style>
+:root{--purple:#321044;--teal:#087f8c;--gold:#f4c96b;--ink:#26223a;--muted:#68647b}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;background:linear-gradient(135deg,#321044,#087f8c);font-family:Arial,sans-serif;color:var(--ink)}
+.panel{width:min(100%,430px);background:#fff;border-radius:16px;padding:32px;box-shadow:0 20px 60px #160b2040}
+.brand{font-weight:800;color:var(--purple);font-size:18px}.brand span{color:var(--teal)}
+h1{color:var(--purple);margin:24px 0 8px}.muted{color:var(--muted);font-size:14px;line-height:1.55}
+label{display:block;font-weight:700;font-size:13px;margin:18px 0 7px}
+input{width:100%;padding:13px;border:1px solid #d8d2df;border-radius:8px;font-size:16px}
+button{width:100%;margin-top:22px;padding:14px;border:0;border-radius:8px;background:var(--teal);color:white;font-size:15px;font-weight:700}
+.notice{margin-top:20px;background:#fff5df;border-left:4px solid var(--gold);padding:13px;border-radius:5px;font-size:13px;line-height:1.5}
+a{color:var(--teal);font-weight:700;text-decoration:none}
+</style></head>
+<body><main class="panel">
+<a class="brand" href="index.html">COMPASSION <span>BIBLE COLLEGE</span></a>
+<h1>Administrator Login</h1>
+<p class="muted">This area is intended for authorised college administrators.</p>
+<form id="loginForm">
+<label for="phone">Phone number</label><input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="username" placeholder="Enter authorised phone number" required>
+<label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter password" required>
+<button type="submit">Sign in</button>
+<p id="status" class="muted" role="status"></p>
+</form>
+<div class="notice"><strong>Security note:</strong> This website is hosted as a static site. A secure administrator login needs server-side authentication. Do not publish passwords in HTML or JavaScript files. Connect this page to a secure authentication service before using it for real administration.</div>
+<p style="margin-top:20px"><a href="index.html">← Return to homepage</a></p>
+</main>
+<script>
+document.getElementById('loginForm').addEventListener('submit', function(event){
+ event.preventDefault();
+ document.getElementById('status').textContent =
+ 'Sign-in is not connected yet. The college website needs secure server-side authentication before administrator access can be enabled.';
+});
+</script></body></html>
